@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Brown",
+    "age": 23,
+    "address": {
+        "street": "David Place",
+        "city": "Nicoleberg",
+        "state": "Missouri",
+        "zip": "38929"
+    },
+    "contact": {
+        "phone": "(873)871-9158x150",
+        "servicePhone": "800056911"
+    },
+    "birthday": "2002-17-01",
+    "ip": "136.129.28.143",
+    "foo": "bar",
+    "profile": {
+        "about": "North glass candidate door material ago history. Speech medical research security partner meeting. Past agreement should themselves.",
+        "bio": "Lay her reason practice. Wait its kid fly. Important according read image.\nThe realize model pay. Change grow information offer in. Truth season wife matter than."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
