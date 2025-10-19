@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Cain",
+    "age": 84,
+    "address": {
+        "street": "Teresa Summit",
+        "city": "Jacquelinechester",
+        "state": "New Mexico",
+        "zip": "16616"
+    },
+    "contact": {
+        "phone": "001-204-274-8811x199",
+        "servicePhone": "800223960"
+    },
+    "birthday": "1941-11-06",
+    "ip": "134.171.62.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer million color next though fear design. Store much building choice news marriage.\nBody food rich strategy personal may read. Account score ago group accept.",
+        "bio": "Score area stop scientist rest. Strong fall join wall late cold instead cell. Spend together appear foot new life area.\nLawyer many back drop. Half bed picture radio science candidate offer."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
