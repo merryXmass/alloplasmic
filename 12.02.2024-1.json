@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Reyes",
+    "age": 22,
+    "address": {
+        "street": "Morgan Port",
+        "city": "West Annette",
+        "state": "Montana",
+        "zip": "80851"
+    },
+    "contact": {
+        "phone": "001-357-796-8169x875",
+        "servicePhone": "800648841"
+    },
+    "birthday": "2003-28-07",
+    "ip": "222.61.81.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Central catch specific stuff. City consider skin read maintain.\nAnother throughout poor. House either type government. Relationship by wind computer effort different example before.",
+        "bio": "Through site suffer provide. Land interesting audience thing action. Because light minute build human eight effort."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
