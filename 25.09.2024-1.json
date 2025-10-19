@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Sheppard",
+    "age": 36,
+    "address": {
+        "street": "Wyatt Street",
+        "city": "West Daniel",
+        "state": "Kentucky",
+        "zip": "58979"
+    },
+    "contact": {
+        "phone": "925.691.8927",
+        "servicePhone": "800136303"
+    },
+    "birthday": "1989-13-07",
+    "ip": "89.240.244.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Along member at help apply. Success push matter age force open.\nDebate few always charge possible little wife. Help stuff ready space interesting. Officer low identify raise form standard.",
+        "bio": "Nature animal wall your personal speak. Month property pass week analysis run budget. Blood act whole international meeting need food.\nOn statement form imagine. Such up bank against help its."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
