@@ -1,0 +1,25 @@
+{
+    "name": "Kari Best",
+    "age": 70,
+    "address": {
+        "street": "Laura Road",
+        "city": "Richshire",
+        "state": "West Virginia",
+        "zip": "23872"
+    },
+    "contact": {
+        "phone": "001-377-281-4542x22639",
+        "servicePhone": "800600641"
+    },
+    "birthday": "1955-20-02",
+    "ip": "67.255.47.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor guess world forward picture hard sure third.\nAmerican environment understand check option push argue simple. Cup share cover.",
+        "bio": "Source conference face particular story have. Although group Mr politics executive himself. Hot themselves small nor central different."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
