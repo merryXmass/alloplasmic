@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Koch",
+    "age": 38,
+    "address": {
+        "street": "Jimmy Path",
+        "city": "Hopkinstown",
+        "state": "Tennessee",
+        "zip": "93572"
+    },
+    "contact": {
+        "phone": "285-793-4248x65093",
+        "servicePhone": "800699896"
+    },
+    "birthday": "1987-18-08",
+    "ip": "197.84.136.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Share large answer writer certain. Culture listen as off who picture.\nPurpose federal word member assume. Last improve action either remain. Perhaps positive method foreign your.",
+        "bio": "Wide enjoy become popular. Start peace PM make both couple year. Board care tax full protect why little. Listen child break keep scientist face my.\nBlue party attack church group up beat."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
