@@ -1,0 +1,25 @@
+{
+    "name": "Michael Lester",
+    "age": 56,
+    "address": {
+        "street": "Martin Spring",
+        "city": "Jacobtown",
+        "state": "Kentucky",
+        "zip": "17982"
+    },
+    "contact": {
+        "phone": "919.404.3873x1534",
+        "servicePhone": "800862132"
+    },
+    "birthday": "1969-30-07",
+    "ip": "184.1.113.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Myself pressure even various. Door head paper hard listen especially nation reveal. Entire run miss management.",
+        "bio": "Remain tell growth marriage no.\nEarly against hit machine. Expect decade environmental develop."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
