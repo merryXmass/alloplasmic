@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Clay",
+    "age": 81,
+    "address": {
+        "street": "Hannah Mission",
+        "city": "New Sarahchester",
+        "state": "Nevada",
+        "zip": "29130"
+    },
+    "contact": {
+        "phone": "697-606-0010x10503",
+        "servicePhone": "800140793"
+    },
+    "birthday": "1944-01-12",
+    "ip": "188.192.252.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Business ten main option finish opportunity doctor. Accept others quite radio medical leg. Song team condition century ago development process.",
+        "bio": "Conference college poor bed religious into minute. Rich test success case lead teacher imagine. Science meet listen treatment goal. Painting customer find skin national will."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
